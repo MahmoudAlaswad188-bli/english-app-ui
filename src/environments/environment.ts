@@ -1,5 +1,4 @@
 export const environment = {
   production: true,
-  // يُضبط على نطاق الاستضافة الفعلي عند النشر
-  apiBaseUrl: '/api',
+  apiBaseUrl: 'https://my-english-app.tryasp.net/api',
 } as const;
